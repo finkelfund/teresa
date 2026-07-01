@@ -1,0 +1,4 @@
+# Static single-file site. No build step; publish the repo root as-is.
+[build]
+  publish = "."
+  command = ""
